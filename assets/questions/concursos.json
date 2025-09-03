@@ -1,0 +1,35 @@
+[
+  {
+    "question": "Qual a função do Poder Legislativo?",
+    "options": [
+      "Julgar crimes",
+      "Administrar a Justiça",
+      "Fazer leis e fiscalizar o Executivo",
+      "Executar programas governamentais"
+    ],
+    "correct_index": 2,
+    "explanation": "O Poder Legislativo elabora leis e fiscaliza os atos do Poder Executivo."
+  },
+  {
+    "question": "O que é CLT?",
+    "options": [
+      "Código de Leis Trabalhistas",
+      "Consolidação das Leis do Trabalho",
+      "Carta Legal de Tributos",
+      "Código de Licitações"
+    ],
+    "correct_index": 1,
+    "explanation": "A CLT é a Consolidação das Leis do Trabalho."
+  },
+  {
+    "question": "Qual destes é um princípio da Administração Pública?",
+    "options": [
+      "Intervenção",
+      "Moralidade",
+      "Executividade",
+      "Privacidade"
+    ],
+    "correct_index": 1,
+    "explanation": "Moralidade é um dos princípios constitucionais da administração pública."
+  }
+]

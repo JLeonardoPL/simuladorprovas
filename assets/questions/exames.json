@@ -1,0 +1,35 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": [
+      "Berlin",
+      "Paris",
+      "Rome",
+      "Madrid"
+    ],
+    "correct_index": 1,
+    "explanation": "Paris is the capital and most populous city of France."
+  },
+  {
+    "question": "In mathematics, what is the value of π (pi) approximately?",
+    "options": [
+      "1.41",
+      "2.17",
+      "3.14",
+      "4.20"
+    ],
+    "correct_index": 2,
+    "explanation": "Pi is approximately 3.14159."
+  },
+  {
+    "question": "Which of the following is a programming language?",
+    "options": [
+      "HTTP",
+      "Python",
+      "HTML",
+      "NASA"
+    ],
+    "correct_index": 1,
+    "explanation": "Python is a high-level programming language used for general-purpose programming."
+  }
+]

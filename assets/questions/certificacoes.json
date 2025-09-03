@@ -1,0 +1,35 @@
+[
+  {
+    "question": "Em redes de computadores, o que significa HTTP?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "HyperText Transmission Pathway",
+      "High Transfer Text Protocol",
+      "Host Transfer Text Protocol"
+    ],
+    "correct_index": 0,
+    "explanation": "HTTP significa HyperText Transfer Protocol, usado para comunicação web."
+  },
+  {
+    "question": "Qual das seguintes linguagens é tipicamente usada para consultas a bancos de dados?",
+    "options": [
+      "HTML",
+      "SQL",
+      "CSS",
+      "XML"
+    ],
+    "correct_index": 1,
+    "explanation": "SQL (Structured Query Language) é utilizada para consultar e manipular bancos de dados."
+  },
+  {
+    "question": "O que é criptografia?",
+    "options": [
+      "Criação de senhas simples",
+      "Processo de converter informações em código",
+      "Monitoramento de redes",
+      "Erro em sistemas operacionais"
+    ],
+    "correct_index": 1,
+    "explanation": "Criptografia é o processo de converter dados legíveis em código para protegê-los."
+  }
+]

@@ -1,0 +1,29 @@
+name: simulador_provas_gamificado
+description: >-
+  Aplicativo simulador de provas gamificado para ENEM, concursos públicos,
+  certificações e exames internacionais. Esta é apenas uma versão de
+  demonstração com código base gerado por IA. Você pode ampliar, ajustar
+  as dependências e personalizar o conteúdo conforme a necessidade.
+
+version: 0.1.0
+
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  # Dependência opcional para integração com Supabase. Você pode
+  # utilizar para autenticação e armazenamento de dados em nuvem.
+  supabase_flutter: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/questions/
+    - assets/images/

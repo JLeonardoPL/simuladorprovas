@@ -1,0 +1,35 @@
+[
+  {
+    "question": "Qual a capital do Brasil?",
+    "options": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Brasília",
+      "Belo Horizonte"
+    ],
+    "correct_index": 2,
+    "explanation": "Brasília foi inaugurada em 1960 e é a capital do Brasil."
+  },
+  {
+    "question": "O que é fotossíntese?",
+    "options": [
+      "Processo de reprodução das plantas",
+      "Transformação de energia luminosa em química",
+      "Circulação de seiva",
+      "Degrau de cadeia alimentar"
+    ],
+    "correct_index": 1,
+    "explanation": "A fotossíntese é o processo pelo qual as plantas convertem energia luminosa em energia química."
+  },
+  {
+    "question": "Quem escreveu 'Os Lusíadas'?",
+    "options": [
+      "Camões",
+      "Machado de Assis",
+      "Carlos Drummond",
+      "Fernando Pessoa"
+    ],
+    "correct_index": 0,
+    "explanation": "Luís de Camões é autor da obra épica 'Os Lusíadas'."
+  }
+]
